@@ -72,6 +72,7 @@ src/main/resources/
     │   ├── list.html               # 목록 (검색/필터)
     │   ├── view.html               # 상세보기
     │   ├── form.html               # 등록/수정 폼
+    │   ├── ranking.html            # 랭킹 페이지
     │   └── admin.html              # 관리자 페이지
     │
     └── error.html                   # 에러 페이지
